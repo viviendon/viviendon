@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm viviendon
 
-<!--
-**viviendon/viviendon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am interested in AI tools, human-AI interaction, privacy-aware software design, and research prototypes for safer AI output handling.
 
-Here are some ideas to get you started:
+## Open-source project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [AI Output Preview Controller](https://github.com/viviendon/ai-output-preview-controller)  
+  A privacy-sanitized research prototype for AI output preview, boundary checking, user review, and controlled result handling.
+
+## Current focus
+
+- AI-generated output preview
+- User-side review and confirmation flow
+- Boundary notes for AI candidate outputs
+- Privacy-aware open-source release
+- Lightweight controller-style AI tool design
